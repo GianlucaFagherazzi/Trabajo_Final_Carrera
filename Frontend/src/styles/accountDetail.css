@@ -1,0 +1,33 @@
+
+/* ── Subtítulo tarjetas ── */
+.account-detail-container h3 {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-text-secondary);
+}
+
+/* ── Info de la cuenta ── */
+.account-detail-info {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.account-detail-info p {
+  font-size: 16px;
+  color: var(--color-text-primary);
+  margin: 0;
+  padding: 10px 14px;
+  background: color-mix(in srgb, var(--color-bg-secondary) 6%, transparent);
+  border-radius: 8px;
+  border-left: 4px solid var(--color-text-secondary);
+}
+
+.account-detail-info p b {
+  font-weight: 600;
+  margin-right: 6px;
+}

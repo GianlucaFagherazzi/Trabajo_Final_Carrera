@@ -1,0 +1,60 @@
+/* CONTENEDOR GENERAL */
+.products-page {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 20px;
+}
+
+/* CONTENIDO */
+.products-container {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* TÍTULO */
+.products-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* BOTÓN ARRIBA (cuando hay productos) */
+.products-actions {
+  margin-bottom: 15px;
+}
+
+/* BOTÓN CREAR */
+.create-product-btn {
+  display: inline-block;
+}
+
+/* ESTADO VACÍO */
+.empty-state {
+  margin-top: 10px;
+}
+
+.empty-state p {
+  margin-bottom: 10px;
+  color: var(--color-text-secondary);
+}
+
+/* GRID MOBILE */
+.products-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* GRID DESKTOP */
+@media (min-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+
+  /* hace que las cards se adapten bien */
+  .products-grid .card {
+    width: 100%;
+    max-width: none;
+  }
+}

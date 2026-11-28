@@ -1,0 +1,48 @@
+/* ── Contenedor principal ── */
+.tarjet-detail-container {
+  max-width: 480px;
+}
+
+/* ── Info de la tarjeta ── */
+.tarjet-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.tarjet-detail-info p {
+  font-size: 16px;
+  margin: 0;
+  padding: 10px 14px;
+  background: color-mix(in srgb, #1f1919 6%, transparent);
+  border-radius: 8px;
+  border-left: 4px solid #1f1919;
+}
+
+.tarjet-detail-info p b {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+/* ── Botones ── */
+.tarjet-detail-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-acreditar:active {
+  transform: scale(0.98);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .tarjet-detail-container {
+    max-width: 100%;
+    margin: 1rem;
+    width: calc(100% - 2rem);
+    border-radius: 25px;
+    box-sizing: border-box;
+  }
+}

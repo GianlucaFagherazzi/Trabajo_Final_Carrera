@@ -1,0 +1,16 @@
+.categories-page {
+  padding: 2rem;
+}
+
+/* mensaje vacío */
+.empty-message {
+  text-align: center;
+  margin-bottom: 1rem;
+  opacity: 0.7;
+}
+
+/* ── Botón crear categoría ── */
+.create-btn {
+  display: block !important;
+  margin: 1.5rem auto;
+}
